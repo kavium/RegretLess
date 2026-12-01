@@ -1,6 +1,6 @@
 {
-  "version": "2026-11-30T16:42:49.340Z",
-  "generatedAt": "2026-11-30T16:42:49.340Z",
+  "version": "2026-12-01T23:34:39.135Z",
+  "generatedAt": "2026-12-01T23:34:39.135Z",
   "subjects": [
     {
       "id": "46-dp-physics-last-assessment-2024",
@@ -111,8 +111,8 @@
     {
       "id": "58-dp-chemistry-first-assessment-2025",
       "name": "DP Chemistry First Assessment (2025)",
-      "bundleUrl": "/data/subjects/58-dp-chemistry-first-assessment-2025/index-213f84ef0b1f49e5ae6738bb54a988326089996d.json",
-      "bundleHash": "213f84ef0b1f49e5ae6738bb54a988326089996d",
+      "bundleUrl": "/data/subjects/58-dp-chemistry-first-assessment-2025/index-2ef4a312f6990895eba5bace0ad639fce901f2e9.json",
+      "bundleHash": "2ef4a312f6990895eba5bace0ad639fce901f2e9",
       "questionCount": 1171,
       "nodeCount": 202,
       "paperCoverage": [
